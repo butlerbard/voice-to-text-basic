@@ -1,0 +1,33 @@
+# 可重新產生
+.venv/
+build/
+dist/
+__pycache__/
+
+# 個人設定與金鑰
+settings.json
+.env
+
+# 個人的進度筆記
+/TODO.md
+
+# 模型約 1.5 GB，超過 GitHub 單檔上限，請使用者自行下載
+*.bin
+
+# 測試用的音檔、影片和輸出結果，可能含有個人內容
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.wma
+*.flac
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.avi
+*.wmv
+*.srt
+*.vtt
+/*.txt
+!/assets/benchmark.wav
